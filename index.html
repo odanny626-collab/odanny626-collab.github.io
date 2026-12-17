@@ -173,6 +173,22 @@ body.noscroll{overflow:hidden}
 .chk li::before{content:"";position:absolute;left:0;top:.45rem;width:.95rem;height:.95rem;border-radius:50%;background:rgba(212,175,55,.15) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E6C65C' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/70% no-repeat}
 .disclaimer{margin-top:2rem;padding:1rem 1.2rem;border-radius:12px;border:1px dashed rgba(212,175,55,.4);color:#BDB8AE;font-size:.9rem;background:rgba(212,175,55,.04)}
 
+
+/* Qualifications & software */
+.qual-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+.qual{background:linear-gradient(180deg,#181818 0%,#121212 100%);border:1px solid var(--line2);border-radius:var(--r);padding:1.8rem 1.7rem 1.6rem}
+.qual h3{font-size:1.3rem;margin:.2rem 0 1rem}
+.qual-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.qual-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3rem 1rem;align-items:center;padding:.8rem 1rem;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--line2)}
+.qual-list b{display:block;color:var(--ink);font-weight:600}
+.qual-list span{display:block;color:var(--muted);font-size:.9rem}
+.qual-list .id{font-family:var(--serif);color:var(--gold-l);font-size:1rem;white-space:nowrap;text-align:right}
+.tools-groups{display:grid;gap:1.1rem}
+.tools-group h4{margin:0 0 .55rem;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-l);font-weight:650}
+.chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.chips li{padding:.45rem .85rem;border-radius:999px;border:1px solid rgba(212,175,55,.35);background:rgba(212,175,55,.06);color:#E8E3D8;font-size:.94rem;font-weight:550}
+.qual-note{margin-top:1.3rem;color:#9C978D;font-size:.86rem}
+
 /* Contact */
 .cta-box{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:3rem;border-radius:24px;border:1px solid var(--line);background:radial-gradient(ellipse at 0% 0%,rgba(212,175,55,.16),transparent 55%),linear-gradient(180deg,#161616,#0F0F0F);position:relative;overflow:hidden}
 .cta-box p{color:#CFC9BE}
@@ -216,6 +232,9 @@ footer{border-top:1px solid var(--line);background:#080808;padding:3rem 0 2rem;c
   section{padding:4.2rem 0}
   .wrap{padding:0 1.15rem}
   .svc,.gal,.steps,.dl,.foot{grid-template-columns:1fr}
+  .qual-grid{grid-template-columns:1fr}
+  .qual-list li{grid-template-columns:1fr}
+  .qual-list .id{text-align:left}
   .ph,.ph.wide,.ph.narrow{grid-column:span 12;height:auto;aspect-ratio:4/3}
   .hero{min-height:auto;padding:3.6rem 0 3.4rem}
   .hero::before{background:linear-gradient(180deg,rgba(11,11,11,.86) 0%,rgba(11,11,11,.92) 60%,#0B0B0B 100%)}
@@ -249,6 +268,7 @@ footer{border-top:1px solid var(--line);background:#080808;padding:3rem 0 2rem;c
       <li><a href="#services">Services</a></li>
       <li><a href="#field">Field Work</a></li>
       <li><a href="#gallery">Construction Details</a></li>
+      <li><a href="#qualifications">Qualifications</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
       <li><a class="btn btn-gold btn-sm" href="tel:+19096958326">Call (909) 695-8326</a></li>
@@ -455,6 +475,39 @@ footer{border-top:1px solid var(--line);background:#080808;padding:3rem 0 2rem;c
       </aside>
     </div>
     <p class="disclaimer">Orozco Engineering LLC provides OSP fiber design, drafting, pole loading support, permitting, and technical documentation; we are not a licensed Professional Engineer (PE) firm and do not stamp engineering plans.</p>
+  </div>
+</section>
+
+<section id="qualifications" aria-labelledby="qual-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Qualifications</span>
+      <h2 id="qual-title">Credentials, registrations and <span class="gt">design software</span></h2>
+      <p>Business registrations and the design, GIS and pole loading programs our team uses to prepare OSP fiber and telecom packages.</p>
+    </div>
+    <div class="qual-grid">
+      <div class="qual">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Business credentials and registrations</h3>
+        <ul class="qual-list">
+          <li><div><b>California DGS Small Business / Micro Business</b><span>Certified by the California Department of General Services</span></div><span class="id">#2056977</span></li>
+          <li><div><b>SAM.gov registered and active</b><span>Federal entity registration</span></div><span class="id">UEI VPR5UN84L6N8<br>CAGE 280L9</span></li>
+          <li><div><b>California limited liability company</b><span>Registered with the California Secretary of State</span></div><span class="id">B20260468596</span></li>
+          <li><div><b>City of Fontana Home Occupation Permit</b><span>Approved for office-based OSP fiber and telecom design services</span></div><span class="id">HOP26-0297</span></li>
+        </ul>
+      </div>
+      <div class="qual">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 9l2.5 2.5L7 14M12 14h5"/></svg></div>
+        <h3>Design software and programs</h3>
+        <div class="tools-groups">
+          <div class="tools-group"><h4>CAD and drafting</h4><ul class="chips"><li>AutoCAD</li><li>Bluebeam</li></ul></div>
+          <div class="tools-group"><h4>GIS and network records</h4><ul class="chips"><li>ArcGIS</li><li>IQGeo</li></ul></div>
+          <div class="tools-group"><h4>Pole loading and make-ready</h4><ul class="chips"><li>Katapult Pro</li><li>SPIDAcalc</li><li>O-Calc Pro</li><li>PoleForeman</li><li>JETS</li></ul></div>
+          <div class="tools-group"><h4>Deliverables</h4><ul class="chips"><li>PDF packages</li><li>CAD (DWG) files</li></ul></div>
+        </div>
+        <p class="qual-note">Software names are listed to describe the tools our team works with. All product names are trademarks of their respective owners.</p>
+      </div>
+    </div>
   </div>
 </section>
 
