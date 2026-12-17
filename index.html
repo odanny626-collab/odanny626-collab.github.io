@@ -96,9 +96,7 @@ section{padding:6rem 0;position:relative}
 
 /* Services */
 .svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
-.svc{grid-template-columns:repeat(6,1fr)}
-.svc .card{grid-column:span 2}
-.svc .card:last-child:nth-child(3n+1){grid-column:3/span 2}
+.svc{grid-template-columns:repeat(2,1fr)}
 .card{position:relative;background:linear-gradient(180deg,#181818 0%,#121212 100%);border:1px solid var(--line2);border-radius:var(--r);padding:1.9rem 1.7rem 1.7rem;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;overflow:hidden}
 .card::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--grad);opacity:0;transition:opacity .22s}
 .card:hover{transform:translateY(-4px);border-color:rgba(212,175,55,.45);box-shadow:0 24px 50px -30px rgba(212,175,55,.45)}
@@ -200,7 +198,6 @@ footer{border-top:1px solid var(--line);background:#080808;padding:3rem 0 2rem;c
 /* Responsive */
 @media (max-width:1040px){
   .svc{grid-template-columns:repeat(2,1fr)}
-  .svc .card,.svc .card:last-child:nth-child(3n+1){grid-column:auto}
   .gal{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:repeat(2,1fr)}
   .about-grid,.cta-box{grid-template-columns:1fr}
@@ -335,6 +332,24 @@ footer{border-top:1px solid var(--line);background:#080808;padding:3rem 0 2rem;c
         <h3>Construction Plans</h3>
         <p>Design and drafting of construction-ready fiber and OSP plan sets, including conduit and vault details, typical construction details, traffic control plans (TCPs) and as-built redline packages, prepared for permitting and field crews.</p>
         <ul class="tags"><li>Construction-ready plan sets</li><li>Conduit and vault details</li><li>Typical construction details</li><li>Traffic control plans (TCPs)</li><li>As-built redline packages</li></ul>
+      </article>
+      <article class="card"><span class="num">08</span>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/><path d="M8.5 10h7M8.5 13h4.5"/></svg></div>
+        <h3>Consulting</h3>
+        <p>Telecommunications and OSP consulting for fiber and telecom infrastructure projects, including network planning, design review, GPON / OLT and fiber design guidance, pole loading and JPA analysis guidance, permitting and utility coordination, and project management support.</p>
+        <ul class="tags"><li>Network planning</li><li>Design review</li><li>GPON / OLT guidance</li><li>Pole loading and JPA guidance</li><li>Permitting and utility coordination</li><li>Project management support</li></ul>
+      </article>
+      <article class="card"><span class="num">09</span>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M10.6 12l1 1 1.9-2"/></svg></div>
+        <h3>Construction Oversight</h3>
+        <p>Construction inspection, field oversight and quality assurance during build-out, checking work performed by contractors and field crews against the approved plans, details and permit requirements.</p>
+        <ul class="tags"><li>Construction inspection</li><li>Field oversight</li><li>Quality assurance</li><li>Plan and detail compliance</li><li>Inspection reports</li></ul>
+      </article>
+      <article class="card"><span class="num">10</span>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="M7.5 13.5h5M7.5 16.5h8"/><path d="M15.5 13l1 1 2-2"/></svg></div>
+        <h3>Construction Management</h3>
+        <p>Management of construction-phase deliverables for work performed by contractors, including schedules, contractor coordination, RFI and redline review, and closeout documentation.</p>
+        <ul class="tags"><li>Deliverable tracking</li><li>Schedules</li><li>Contractor coordination</li><li>RFI and redline review</li><li>Closeout documentation</li></ul>
       </article>
     </div>
   </div>
