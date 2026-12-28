@@ -142,6 +142,10 @@ section{padding:6rem 0;position:relative}
 .dl .pdf{flex:none;width:48px;height:48px;border-radius:12px;background:var(--grad);color:#0B0B0B;display:flex;align-items:center;justify-content:center}
 .dl .pdf svg{width:24px;height:24px}
 .dl b{display:block;font-weight:650}.dl small{color:var(--muted)}
+.plans{margin-top:3rem;padding-top:2.4rem;border-top:1px solid var(--line2)}
+.plans .head{margin-bottom:1.6rem}
+.plans .sheet button img{aspect-ratio:auto;height:auto}
+.dl.dl-3{grid-template-columns:repeat(3,1fr)}
 
 /* Lightbox */
 .lb{position:fixed;inset:0;z-index:500;background:rgba(5,5,5,.985);display:none;align-items:center;justify-content:center;padding:4.5rem 5rem 3.5rem}
@@ -231,7 +235,7 @@ footer{border-top:1px solid var(--line);background:#080808;padding:3rem 0 2rem;c
   body{font-size:16px}
   section{padding:4.2rem 0}
   .wrap{padding:0 1.15rem}
-  .svc,.gal,.steps,.dl,.foot{grid-template-columns:1fr}
+  .svc,.gal,.steps,.dl,.dl.dl-3,.foot{grid-template-columns:1fr}
   .qual-grid{grid-template-columns:1fr}
   .qual-list li{grid-template-columns:1fr}
   .qual-list .id{text-align:left}
@@ -436,6 +440,25 @@ footer{border-top:1px solid var(--line);background:#080808;padding:3rem 0 2rem;c
       <a href="Orozco_Engineering_LLC_Typical_Construction_Details_SAMPLE.pdf" download><span class="pdf" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 20h16"/></svg></span><span><b>Download Typical Construction Details (PDF)</b><small>D-1 to D-9 sample set, 10 pages</small></span></a>
       <a href="Orozco-Engineering-LLC-Portfolio-with-Construction-Details-SAMPLE.pdf" download><span class="pdf" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 20h16"/></svg></span><span><b>Download Portfolio with Construction Details (PDF)</b><small>Company portfolio plus the sample detail sheets, 11 pages</small></span></a>
     </div>
+
+    <div class="plans" id="osp-samples">
+      <div class="head">
+        <span class="kicker">Portfolio: underground OSP plans (sample)</span>
+        <h3>Underground conduit &amp; OSP design <span class="gt">samples</span></h3>
+        <p>Sample underground conduit and OSP design layouts from Orozco Engineering LLC. These portfolio previews use generalized street labels and are illustrations of drawing style and content, not submitted projects. Click any sheet to view it full screen, or download the PDF.</p>
+      </div>
+      <div class="gal">
+      <figure class="sheet" data-cat="plans"><button type="button" data-full="assets/portfolio/osp-conduit-sample-1.png" aria-label="Open Underground Conduit and OSP Design Layout (Sample 1) full screen"><img src="assets/portfolio/osp-conduit-sample-1.png" width="1400" height="793" alt="Underground Conduit and OSP Design Layout (Sample 1)" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span></button><figcaption><small>Sample 1 | Underground OSP</small><b>Underground Conduit &amp; OSP Design Layout (Sample 1)</b></figcaption></figure>
+      <figure class="sheet" data-cat="plans"><button type="button" data-full="assets/portfolio/osp-conduit-sample-2.png" aria-label="Open Multi-Sheet Underground Conduit and Cabinet Layout (Sample 2) full screen"><img src="assets/portfolio/osp-conduit-sample-2.png" width="1400" height="793" alt="Multi-Sheet Underground Conduit and Cabinet Layout (Sample 2)" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span></button><figcaption><small>Sample 2 | Sheet 1</small><b>Multi-Sheet Underground Conduit &amp; Cabinet Layout (Sample 2)</b></figcaption></figure>
+      <figure class="sheet" data-cat="plans"><button type="button" data-full="assets/portfolio/osp-conduit-sample-2-sheet-2.png" aria-label="Open Multi-Sheet Underground Conduit and Cabinet Layout (Sample 2, Sheet 2) full screen"><img src="assets/portfolio/osp-conduit-sample-2-sheet-2.png" width="1400" height="793" alt="Multi-Sheet Underground Conduit and Cabinet Layout (Sample 2, Sheet 2)" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span></button><figcaption><small>Sample 2 | Sheet 2</small><b>Multi-Sheet Underground Conduit &amp; Cabinet Layout (Sample 2, Sheet 2)</b></figcaption></figure>
+      <figure class="sheet" data-cat="plans"><button type="button" data-full="assets/portfolio/osp-underground-sample-3.png" aria-label="Open Underground Duct and Right-of-Way Permit Plan (Sample 3) full screen"><img src="assets/portfolio/osp-underground-sample-3.png" width="1400" height="933" alt="Underground Duct and Right-of-Way Permit Plan (Sample 3)" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span></button><figcaption><small>Sample 3 | Underground OSP</small><b>Underground Duct &amp; Right-of-Way Permit Plan (Sample 3)</b></figcaption></figure>
+      </div>
+      <div class="dl dl-3">
+        <a href="Orozco_Engineering_OSP_Conduit_Sample_1.pdf" download><span class="pdf" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 20h16"/></svg></span><span><b>Download Underground Conduit &amp; OSP Design Layout (Sample 1)</b><small>PDF sample, 1 sheet</small></span></a>
+        <a href="Orozco_Engineering_OSP_Conduit_Sample_2.pdf" download><span class="pdf" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 20h16"/></svg></span><span><b>Download Multi-Sheet Underground Conduit &amp; Cabinet Layout (Sample 2)</b><small>PDF sample, 2 sheets</small></span></a>
+        <a href="Orozco_Engineering_OSP_Underground_Sample_3.pdf" download><span class="pdf" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 20h16"/></svg></span><span><b>Download Underground Duct &amp; Right-of-Way Permit Plan (Sample 3)</b><small>PDF sample, 1 sheet</small></span></a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -575,10 +598,11 @@ footer{border-top:1px solid var(--line);background:#080808;padding:3rem 0 2rem;c
 
   var fbtns=[].slice.call(document.querySelectorAll('.filters button'));
   var sheets=[].slice.call(document.querySelectorAll('.sheet'));
+  var filterSheets=[].slice.call(document.querySelectorAll('#gal .sheet'));
   fbtns.forEach(function(b){b.addEventListener('click',function(){
     var f=b.getAttribute('data-f');
     fbtns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
-    sheets.forEach(function(s){s.hidden=!(f==='all'||s.getAttribute('data-cat')===f);});
+    filterSheets.forEach(function(s){s.hidden=!(f==='all'||s.getAttribute('data-cat')===f);});
   });});
 
   var lb=document.getElementById('lb'),img=document.getElementById('lb-img'),cap=document.getElementById('lb-cap');
